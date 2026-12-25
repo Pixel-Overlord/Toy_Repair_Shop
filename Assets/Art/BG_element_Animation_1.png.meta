@@ -1,0 +1,1604 @@
+fileFormatVersion: 2
+guid: 66cda06cfd2a9bf41b520db5d9be98b0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG_element_Animation_1_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491948180cdfb8046aada67f3ce6ebc9
+      internalID: 1232092521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_2
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 196dd464e3692214691189a6d8b44a77
+      internalID: -324874672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_3
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ac829a84ecfe2499a0f8cb0d717db1
+      internalID: 1089558580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_4
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6b8bcf476ba42641a740e45605cb7ed
+      internalID: 610332211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_5
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2e7c0fbda284a4096f1335fdee7942
+      internalID: 469485484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_6
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4882e6da62e63014a8eaf0657b789743
+      internalID: -1227519273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_7
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 360ab347a50b6fe4e8ad5df482b35869
+      internalID: -1559033501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_8
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58ae0600cd39de544b7887759e95fce8
+      internalID: -200274176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_9
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d123cc91b426747ade4b2f1b4900d1
+      internalID: -820876771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_11
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 776
+        width: 98
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d3103547310d9e409997fd07baa2c4e
+      internalID: -1466815513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 588
+        width: 132
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc780f085cc3a2c4689a2ed8dfd76096
+      internalID: 529398037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 587
+        width: 132
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f99288d0e71474fa6c4219c887ffae
+      internalID: -293431898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_27
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 586
+        width: 126
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33628f7638c7f9b43abeb51cfe6667d0
+      internalID: 1856645012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_29
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 588
+        width: 134
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58cb03e853698e40acf989f2898cfe0
+      internalID: 2019654507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_30
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 601
+        width: 145
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6233ffb18b13aac45b5d1714e324700a
+      internalID: 566828625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_32
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 582
+        width: 156
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a83c6b69815d974bb98f82b70cd82e5
+      internalID: 1098318801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_41
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 588
+        width: 146
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4759a20874767644c91bc02bae4027a4
+      internalID: -1942596619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_42
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 591
+        width: 126
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3902d94c9d440bb488c43cd4bb7bee73
+      internalID: -764306947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_43
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 590
+        width: 157
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c58b487f0f1b048843b29e8e3300ca
+      internalID: -845263486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_44
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 588
+        width: 140
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b149e5616a07064eaa74561bed3d82f
+      internalID: -1193687258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_45
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 582
+        width: 126
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a30e51f80383645b4911499a6648dd
+      internalID: -1349270797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_58
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 445
+        width: 138
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5dc6f57c3e7d549ae428e5183c1f78
+      internalID: -1583102102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_59
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 432
+        width: 132
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d7107a0709cf646bbbd4ac34a86f6f
+      internalID: -173459949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_62
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 426
+        width: 131
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4d3c82c028bd348a6eeb800e3ab76a
+      internalID: 1155184147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_63
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 426
+        width: 112
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045d3a395a5d34b43ad5160b35b7fa6e
+      internalID: -279705143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_67
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 420
+        width: 128
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3518be38a1a8e9343b44153f870b8748
+      internalID: -834405686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_71
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 438
+        width: 134
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9749d5ba780a8d448959b5de14818754
+      internalID: 683230971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_76
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 419
+        width: 132
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67c7e42292696a47aded517b8fbcd7c
+      internalID: 708370157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_79
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 438
+        width: 132
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1dd80e02e65e6c43aa3ea6a5fb60094
+      internalID: 2073237945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_81
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 432
+        width: 138
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ece5169c5cc33c4a91f5a87c7e2f3df
+      internalID: -1218920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_82
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 424
+        width: 168
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a065c8c0c932242b17dde92b98884e
+      internalID: 103484120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_100
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 312
+        width: 132
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ddd283796f8404489f852c8c385e46f
+      internalID: 1503482480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_101
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 300
+        width: 116
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6781429b62e4ba41ac12b55b5555e6e
+      internalID: 1766459075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_102
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 299
+        width: 134
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d61dfba6033634ea26bcf5fa61e9d4
+      internalID: 1454441504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_105
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 307
+        width: 114
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4657e9a5a85bb6647b372839e01baad5
+      internalID: 684037747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_107
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 294
+        width: 95
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912395b5fdd90f44b9797fbfd5cba533
+      internalID: -170010136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_109
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 306
+        width: 150
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc445308d8034649bf42e444be7bb95
+      internalID: 1868221137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_110
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 311
+        width: 120
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ead1ad9d64855847ae2249d93b9415c
+      internalID: 2032686776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_111
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 288
+        width: 130
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f9803781ab6b942bce66e9540dba83
+      internalID: 1088215609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_112
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 294
+        width: 168
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f66c39d4f133ed9478050cc69cdf972d
+      internalID: -1592030138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_113
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 294
+        width: 132
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd7e514b24884f4bac2c7c5d88fc209
+      internalID: -479274892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_122
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 172
+        width: 138
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b157fc4dc7d429b4280a8281afc46f17
+      internalID: 1482377979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_123
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 162
+        width: 126
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb92d2bb518be343a472d012014cce0
+      internalID: -629205627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_126
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 172
+        width: 138
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391e08825c4025044b68cde78cd36ca2
+      internalID: 1169995502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_127
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 151
+        width: 138
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c979b2b7c9cdb0347848b06a65727361
+      internalID: 523406621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_129
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 154
+        width: 138
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c51382cccfb5a8d478d497de5a56f4e0
+      internalID: 131781262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_133
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 150
+        width: 140
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256de4aadfb88484b9a43cb2a24be135
+      internalID: 1429034266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_134
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 172
+        width: 126
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb86955bdc938384cb852c646a68ef63
+      internalID: -1459699916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_136
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 150
+        width: 162
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e41986d589f257444ba3ba87247a1d68
+      internalID: 1190086136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_137
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 150
+        width: 144
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b0977824d7f844ca91d49336488174
+      internalID: 1886829254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_138
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 150
+        width: 126
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb27ca690ef6a9d4ea020752e032c385
+      internalID: -431713884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_147
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 6
+        width: 156
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf2fbdfbf5e96d4a93c116364250633
+      internalID: -1994308623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_149
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 24
+        width: 138
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76d5da85b8e4154cbdfda693d4d56b6
+      internalID: -1878198253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_151
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 120
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f2fb4a4a16a7ab45aec5e09db99d7dc
+      internalID: -24163329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_154
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 6
+        width: 186
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ed0cb656385594c83e28b56a03f901
+      internalID: 1380065004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_156
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 137
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407ee3c9e9dbe544a8f5185230af3b00
+      internalID: -696606709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_158
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 6
+        width: 138
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75e620db84719c41bc6fe9f0ef4f1ff
+      internalID: 219469937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_159
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 12
+        width: 143
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91c982ac187e094ca06903db5caf644
+      internalID: 1669418057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_160
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 6
+        width: 128
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36da0277bad6df74c9b693cd6510bd1c
+      internalID: -1562806922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_162
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 6
+        width: 138
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7042ad25cbf111e46a2812ac3e0a01e6
+      internalID: 559178266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG_element_Animation_1_164
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 6
+        width: 138
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b8a0c8422a261749978e7e6cfb94bd8
+      internalID: 417170465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline:
+    - - {x: -817, y: 292.5}
+      - {x: -817, y: 455.5}
+      - {x: -663, y: 455.5}
+      - {x: -663, y: 292.5}
+    - - {x: -639, y: 309.5}
+      - {x: -639, y: 455.5}
+      - {x: -528, y: 455.5}
+      - {x: -528, y: 309.5}
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      BG_element_Animation_1_0: 1232092521
+      BG_element_Animation_1_1: 1063732725
+      BG_element_Animation_1_10: -632603924
+      BG_element_Animation_1_100: 1503482480
+      BG_element_Animation_1_101: 1766459075
+      BG_element_Animation_1_102: 1454441504
+      BG_element_Animation_1_103: 1346588503
+      BG_element_Animation_1_104: 518111185
+      BG_element_Animation_1_105: 684037747
+      BG_element_Animation_1_106: 1060885295
+      BG_element_Animation_1_107: -170010136
+      BG_element_Animation_1_108: 1912022358
+      BG_element_Animation_1_109: 1868221137
+      BG_element_Animation_1_11: -1466815513
+      BG_element_Animation_1_110: 2032686776
+      BG_element_Animation_1_111: 1088215609
+      BG_element_Animation_1_112: -1592030138
+      BG_element_Animation_1_113: -479274892
+      BG_element_Animation_1_114: 454525392
+      BG_element_Animation_1_115: 1644980572
+      BG_element_Animation_1_116: 200821527
+      BG_element_Animation_1_117: 578782978
+      BG_element_Animation_1_118: 994806243
+      BG_element_Animation_1_119: 1967820941
+      BG_element_Animation_1_12: 9500794
+      BG_element_Animation_1_120: 421202444
+      BG_element_Animation_1_121: 187399191
+      BG_element_Animation_1_122: 1482377979
+      BG_element_Animation_1_123: -629205627
+      BG_element_Animation_1_124: -1944096954
+      BG_element_Animation_1_125: 1765832834
+      BG_element_Animation_1_126: 1169995502
+      BG_element_Animation_1_127: 523406621
+      BG_element_Animation_1_128: -481320134
+      BG_element_Animation_1_129: 131781262
+      BG_element_Animation_1_13: 204083731
+      BG_element_Animation_1_130: -2081134753
+      BG_element_Animation_1_131: -801770320
+      BG_element_Animation_1_132: 1286366828
+      BG_element_Animation_1_133: 1429034266
+      BG_element_Animation_1_134: -1459699916
+      BG_element_Animation_1_135: 229916683
+      BG_element_Animation_1_136: 1190086136
+      BG_element_Animation_1_137: 1886829254
+      BG_element_Animation_1_138: -431713884
+      BG_element_Animation_1_139: -1120250043
+      BG_element_Animation_1_14: 967615637
+      BG_element_Animation_1_140: -115630168
+      BG_element_Animation_1_141: 1871685858
+      BG_element_Animation_1_142: -2075064968
+      BG_element_Animation_1_143: -1919379362
+      BG_element_Animation_1_144: -819205104
+      BG_element_Animation_1_145: 1298794511
+      BG_element_Animation_1_146: 1863347235
+      BG_element_Animation_1_147: -1994308623
+      BG_element_Animation_1_148: 772719426
+      BG_element_Animation_1_149: -1878198253
+      BG_element_Animation_1_15: 471095226
+      BG_element_Animation_1_150: 702701083
+      BG_element_Animation_1_151: -24163329
+      BG_element_Animation_1_152: -118005152
+      BG_element_Animation_1_153: -2045470998
+      BG_element_Animation_1_154: 1380065004
+      BG_element_Animation_1_155: 1415253188
+      BG_element_Animation_1_156: -696606709
+      BG_element_Animation_1_157: -1513678607
+      BG_element_Animation_1_158: 219469937
+      BG_element_Animation_1_159: 1669418057
+      BG_element_Animation_1_16: 529398037
+      BG_element_Animation_1_160: -1562806922
+      BG_element_Animation_1_161: -457410739
+      BG_element_Animation_1_162: 559178266
+      BG_element_Animation_1_163: -440215122
+      BG_element_Animation_1_164: 417170465
+      BG_element_Animation_1_165: 1466915401
+      BG_element_Animation_1_166: -1371990515
+      BG_element_Animation_1_167: 935172761
+      BG_element_Animation_1_168: -1033478353
+      BG_element_Animation_1_169: -998093714
+      BG_element_Animation_1_17: 2032063835
+      BG_element_Animation_1_170: 1416977707
+      BG_element_Animation_1_171: 1389027829
+      BG_element_Animation_1_172: 1325260779
+      BG_element_Animation_1_173: -1618473405
+      BG_element_Animation_1_174: -1984259551
+      BG_element_Animation_1_175: -1209757667
+      BG_element_Animation_1_176: 1490402169
+      BG_element_Animation_1_177: 369241488
+      BG_element_Animation_1_178: -110012346
+      BG_element_Animation_1_179: -1926030657
+      BG_element_Animation_1_18: 616150662
+      BG_element_Animation_1_180: -1334156145
+      BG_element_Animation_1_181: 717067578
+      BG_element_Animation_1_182: 1212785601
+      BG_element_Animation_1_183: 1384595849
+      BG_element_Animation_1_184: -1279922980
+      BG_element_Animation_1_185: 478633240
+      BG_element_Animation_1_186: -796139120
+      BG_element_Animation_1_187: 1044015972
+      BG_element_Animation_1_19: -569498668
+      BG_element_Animation_1_2: -324874672
+      BG_element_Animation_1_20: -1198440365
+      BG_element_Animation_1_21: 1249640211
+      BG_element_Animation_1_22: 2102958092
+      BG_element_Animation_1_23: -293431898
+      BG_element_Animation_1_24: 1039154532
+      BG_element_Animation_1_25: -1923761115
+      BG_element_Animation_1_26: 136877115
+      BG_element_Animation_1_27: 1856645012
+      BG_element_Animation_1_28: -1304060577
+      BG_element_Animation_1_29: 2019654507
+      BG_element_Animation_1_3: 1089558580
+      BG_element_Animation_1_30: 566828625
+      BG_element_Animation_1_31: 1235988208
+      BG_element_Animation_1_32: 1098318801
+      BG_element_Animation_1_33: -568013590
+      BG_element_Animation_1_34: 1157418441
+      BG_element_Animation_1_35: 18210670
+      BG_element_Animation_1_36: 1901635349
+      BG_element_Animation_1_37: -1161725270
+      BG_element_Animation_1_38: -1924828852
+      BG_element_Animation_1_39: 1880399224
+      BG_element_Animation_1_4: 610332211
+      BG_element_Animation_1_40: 1886659481
+      BG_element_Animation_1_41: -1942596619
+      BG_element_Animation_1_42: -764306947
+      BG_element_Animation_1_43: -845263486
+      BG_element_Animation_1_44: -1193687258
+      BG_element_Animation_1_45: -1349270797
+      BG_element_Animation_1_46: -2023064063
+      BG_element_Animation_1_47: -515739844
+      BG_element_Animation_1_48: -410084659
+      BG_element_Animation_1_49: 253793340
+      BG_element_Animation_1_5: 469485484
+      BG_element_Animation_1_50: -1782311939
+      BG_element_Animation_1_51: -158737907
+      BG_element_Animation_1_52: -1543102706
+      BG_element_Animation_1_53: -957921280
+      BG_element_Animation_1_54: 2011421540
+      BG_element_Animation_1_55: -164279285
+      BG_element_Animation_1_56: -490851241
+      BG_element_Animation_1_57: 1813263853
+      BG_element_Animation_1_58: -1583102102
+      BG_element_Animation_1_59: -173459949
+      BG_element_Animation_1_6: -1227519273
+      BG_element_Animation_1_60: -2008580524
+      BG_element_Animation_1_61: -978684734
+      BG_element_Animation_1_62: 1155184147
+      BG_element_Animation_1_63: -279705143
+      BG_element_Animation_1_64: -115554004
+      BG_element_Animation_1_65: 1832217351
+      BG_element_Animation_1_66: -2020852556
+      BG_element_Animation_1_67: -834405686
+      BG_element_Animation_1_68: -305806539
+      BG_element_Animation_1_69: -1353538649
+      BG_element_Animation_1_7: -1559033501
+      BG_element_Animation_1_70: 338100183
+      BG_element_Animation_1_71: 683230971
+      BG_element_Animation_1_72: -243257222
+      BG_element_Animation_1_73: 1740078083
+      BG_element_Animation_1_74: 1123397149
+      BG_element_Animation_1_75: 1576340139
+      BG_element_Animation_1_76: 708370157
+      BG_element_Animation_1_77: -665150425
+      BG_element_Animation_1_78: 1068329783
+      BG_element_Animation_1_79: 2073237945
+      BG_element_Animation_1_8: -200274176
+      BG_element_Animation_1_80: -425552348
+      BG_element_Animation_1_81: -1218920
+      BG_element_Animation_1_82: 103484120
+      BG_element_Animation_1_83: 950002143
+      BG_element_Animation_1_84: -825827061
+      BG_element_Animation_1_85: -832428228
+      BG_element_Animation_1_86: 736212046
+      BG_element_Animation_1_87: -459362477
+      BG_element_Animation_1_88: -808642386
+      BG_element_Animation_1_89: -479119858
+      BG_element_Animation_1_9: -820876771
+      BG_element_Animation_1_90: 53669578
+      BG_element_Animation_1_91: 1861869085
+      BG_element_Animation_1_92: 1244309394
+      BG_element_Animation_1_93: 2116929451
+      BG_element_Animation_1_94: 831122842
+      BG_element_Animation_1_95: -1958859188
+      BG_element_Animation_1_96: 1528653019
+      BG_element_Animation_1_97: 693564362
+      BG_element_Animation_1_98: -570102656
+      BG_element_Animation_1_99: -507076186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
