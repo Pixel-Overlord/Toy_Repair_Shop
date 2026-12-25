@@ -35,7 +35,7 @@ namespace ToyRepairShop.UI
                 return;
             }
 
-            _windowRect = GUI.Window(GetInstanceID(), _windowRect, DrawWindow, "Workshop Debug");
+            _windowRect = GUI.Window(0, _windowRect, DrawWindow, "Workshop Debug");
         }
 
         private void DrawWindow(int id)

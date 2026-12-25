@@ -11,6 +11,6 @@ namespace ToyRepairShop.Gameplay.Repositories
     {
         ToyData GetById(string toyId);
         IReadOnlyList<ToyData> GetAllUnlocked(int playerLevel);
-        ToyData GetRandom();
+        ToyData GetRandomUnlocked(int playerLevel);
     }
 }

@@ -45,17 +45,6 @@ namespace ToyRepairShop.Data.ScriptableObjects
             return unlocked;
         }
 
-        /// <summary>Returns a uniformly random toy from the full catalogue, or null if empty.</summary>
-        public ToyData GetRandomToy()
-        {
-            if (_toys.Count == 0)
-            {
-                return null;
-            }
-
-            return _toys[Random.Range(0, _toys.Count)];
-        }
-
         private void OnValidate()
         {
             var seenIds = new HashSet<string>();

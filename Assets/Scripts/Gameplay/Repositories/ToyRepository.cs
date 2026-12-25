@@ -18,6 +18,10 @@ namespace ToyRepairShop.Gameplay.Repositories
 
         public ToyData GetById(string toyId) => _database.GetToyById(toyId);
         public IReadOnlyList<ToyData> GetAllUnlocked(int playerLevel) => _database.GetAllUnlocked(playerLevel);
-        public ToyData GetRandom() => _database.GetRandomToy();
+        public ToyData GetRandomUnlocked(int playerLevel)
+        {
+            IReadOnlyList<ToyData> unlocked = GetAllUnlocked(playerLevel);
+            return unlocked.Count == 0 ? null : unlocked[UnityEngine.Random.Range(0, unlocked.Count)];
+        }
     }
 }

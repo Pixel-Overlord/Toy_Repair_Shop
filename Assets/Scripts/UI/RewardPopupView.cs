@@ -8,8 +8,7 @@ namespace ToyRepairShop.UI
     /// <summary>
     /// Reward popup shown when a toy finishes repair: a personalized
     /// "Congratulations for saving me" message, coins earned, and a
-    /// Continue button the player must tap to proceed. Coins shown here
-    /// are session-only - this view never touches SaveManager.
+    /// Continue button the player must tap to proceed.
     /// </summary>
     public sealed class RewardPopupView : MonoBehaviour
     {
@@ -43,7 +42,7 @@ namespace ToyRepairShop.UI
         }
 
         /// <summary>Shows the popup for the given toy and coin amount. onContinue fires once the player taps Continue.</summary>
-        public void Show(string toyName, int coins, Action onContinue)
+        public void Show(string toyName, int coins, string unlockedToyNames, Action onContinue)
         {
             if (_root == null)
             {
@@ -57,7 +56,9 @@ namespace ToyRepairShop.UI
 
             if (_rewardText != null)
             {
-                _rewardText.text = $"+{coins} Coins";
+                _rewardText.text = string.IsNullOrEmpty(unlockedToyNames)
+                    ? $"+{coins} Coins"
+                    : $"+{coins} Coins\nUnlocked: {unlockedToyNames}!";
             }
 
             _onContinue = onContinue;
