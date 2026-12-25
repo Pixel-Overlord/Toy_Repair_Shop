@@ -111,7 +111,7 @@ namespace ToyRepairShop.Managers
 
         private void SpawnAndStartNextToy()
         {
-            Toy toy = _toySpawner.SpawnRandom();
+            Toy toy = _toySpawner.SpawnRandom(PlayerProgression.LevelForCoins(_coinsDisplayView.Coins));
             if (toy == null)
             {
                 return;
@@ -202,16 +202,18 @@ namespace ToyRepairShop.Managers
             _repairHUD.SetInstruction(string.Empty);
             _repairHUD.SetCurrentStep(string.Empty);
             _toyView.PlayRepairedTransition();
+            int levelBefore = PlayerProgression.LevelForCoins(_coinsDisplayView.Coins);
             _coinsDisplayView.AddCoins(toy.Data.RewardCoins);
+            int levelAfter = PlayerProgression.LevelForCoins(_coinsDisplayView.Coins);
             AudioManager.Instance?.PlaySFX(_repairCompleteSfx);
-            StartCoroutine(ShowRewardPopupDelayed(toy));
+            StartCoroutine(ShowRewardPopupDelayed(toy, _toySpawner.GetNewlyUnlockedNames(levelBefore, levelAfter)));
         }
 
         /// <summary>Waits a beat before showing the popup so the player actually sees the repaired toy instead of it being instantly covered.</summary>
-        private IEnumerator ShowRewardPopupDelayed(Toy toy)
+        private IEnumerator ShowRewardPopupDelayed(Toy toy, string unlockedToyNames)
         {
             yield return new WaitForSeconds(_rewardPopupDelay);
-            _rewardPopupView.Show(toy.Data.ToyName, toy.Data.RewardCoins, SpawnAndStartNextToy);
+            _rewardPopupView.Show(toy.Data.ToyName, toy.Data.RewardCoins, unlockedToyNames, SpawnAndStartNextToy);
         }
 
 #if UNITY_EDITOR

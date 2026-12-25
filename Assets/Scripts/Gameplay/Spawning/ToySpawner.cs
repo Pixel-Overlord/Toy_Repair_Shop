@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using ToyRepairShop.Data.ScriptableObjects;
 using ToyRepairShop.Gameplay.Factories;
 using ToyRepairShop.Gameplay.Models;
@@ -9,7 +10,7 @@ namespace ToyRepairShop.Gameplay.Spawning
 {
     /// <summary>
     /// Spawns one runtime Toy at a time from data. Only ever holds a
-    /// single active Toy; Spawn()/SpawnRandom() are the seam a future
+    /// single active Toy; Spawn()/SpawnRandom(level) are the seam a future
     /// object pool or multi-toy queue would sit behind - callers would
     /// not need to change.
     /// </summary>
@@ -54,17 +55,32 @@ namespace ToyRepairShop.Gameplay.Spawning
             return SpawnFromData(data);
         }
 
-        /// <summary>Spawns a uniformly random toy from the full catalogue. Returns null if the catalogue is empty.</summary>
-        public Toy SpawnRandom()
+        /// <summary>Spawns a uniformly random toy unlocked at playerLevel. Returns null if there is none.</summary>
+        public Toy SpawnRandom(int playerLevel)
         {
-            ToyData data = _repository.GetRandom();
+            ToyData data = _repository.GetRandomUnlocked(playerLevel);
             if (data == null)
             {
-                Debug.LogWarning("ToySpawner: ToyDatabase is empty, nothing to spawn.", this);
+                Debug.LogWarning("ToySpawner: no unlocked toys, nothing to spawn.", this);
                 return null;
             }
 
             return SpawnFromData(data);
+        }
+
+        /// <summary>Comma-separated names of toys that unlock going from oldLevel to newLevel, or empty.</summary>
+        public string GetNewlyUnlockedNames(int oldLevel, int newLevel)
+        {
+            var names = new List<string>();
+            foreach (ToyData data in _repository.GetAllUnlocked(newLevel))
+            {
+                if (data.UnlockLevel > oldLevel)
+                {
+                    names.Add(data.ToyName);
+                }
+            }
+
+            return string.Join(", ", names);
         }
 
         private Toy SpawnFromData(ToyData data)

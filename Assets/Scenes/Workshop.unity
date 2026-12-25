@@ -2866,8 +2866,8 @@ MonoBehaviour:
   _rewardPopupView: {fileID: 734255275}
   _coinsDisplayView: {fileID: 1184266934}
   _backToMenuButton: {fileID: 1698298172}
-  _repairCompleteSfx: {fileID: 0}
-  _incorrectToolSfx: {fileID: 0}
+  _repairCompleteSfx: {fileID: 8300000, guid: 37ad63030b264ddcb15be0a4f54b1622, type: 3}
+  _incorrectToolSfx: {fileID: 8300000, guid: d7ed13010e7340dbb6d03564a6b86ec4, type: 3}
   _rewardPopupDelay: 3
 --- !u!4 &1191016584
 Transform:
